@@ -4,32 +4,37 @@ export const profile: Profile = {
   name: "Nisrina Alya Nabilah",
   role: "Product & Developer",
   tagline: "A master of many arts, a prisoner of none.",
-  bio: "I am a Third Year Computer Science student at Universitas Indonesia, bridging the gap between product management, engineering, and design. I design with intention and build with curiosity, focusing on creating systems that are as beautiful as they are resilient.",
+  bio: "I enjoy working across product management, design, and engineering, from talking to users to building prototypes they can try.",
   designPhilosophy: "I am drawn to product work that turns unclear needs into useful decisions, balancing user context, business goals, and feasible execution.",
   developmentPhilosophy: "I build with maintainability in mind: clear data, focused components, and systems that are easy to extend.",
   currentInterests: ["Product systems", "Human-centered AI", "Editorial interfaces", "Developer tooling"],
-  affiliations: [
-    {
+  affiliations: {
+    university: {
       label: "Universitas Indonesia",
       href: "https://www.ui.ac.id",
       logo: "/images/experience/ui.png",
     },
-    {
-      label: "BEM Fasilkom UI",
-      href: "https://bem.cs.ui.ac.id/about",
-      logo: "/images/experience/bem.png",
+    appleAcademy: {
+      label: "Apple Developer Academy",
+      href: "https://appledeveloperacademy.ciputra.ac.id/jakarta/",
+      logo: "/images/experience/apple.svg",
     },
-    {
-      label: "BETIS Fasilkom UI",
-      href: "https://www.instagram.com/betisfasilkomui",
-      logo: "/images/experience/betis.png",
+    pertamina: {
+      label: "Pertamina Patra Niaga",
+      href: "https://pertaminapatraniaga.com/",
+      logo: "/images/experience/pertamina.png",
     },
-    {
+    compfest: {
       label: "COMPFEST",
       href: "https://compfest.id",
       logo: "/images/experience/cf18.png",
     },
-  ],
+    bem: {
+      label: "BEM Fasilkom UI",
+      href: "https://bem.cs.ui.ac.id/about",
+      logo: "/images/experience/bem.png",
+    },
+  },
   location: "Jakarta, Indonesia",
   timezone: "Asia/Jakarta",
   email: "nisrinaalyanabilah@gmail.com",

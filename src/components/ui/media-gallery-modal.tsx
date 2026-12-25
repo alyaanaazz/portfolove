@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, Images, X } from "lucide-react";
 import { useState } from "react";
+import { createPortal } from "react-dom";
 
 type MediaGallery = {
   title: string;
@@ -13,6 +14,32 @@ type MediaGalleryModalProps = {
   gallery: MediaGallery | null;
   onClose: () => void;
 };
+
+export function GalleryButton({ title, media }: MediaGallery) {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        aria-haspopup="dialog"
+        aria-label={`Gallery for ${title}`}
+        className="inline-flex items-center gap-2 rounded-full border border-black/10 px-4 py-2 text-sm font-semibold text-zinc-700 transition hover:-translate-y-0.5 hover:border-black/20 hover:text-zinc-950 focus:outline-none focus:ring-2 focus:ring-maroon-800/50 dark:border-white/10 dark:text-zinc-300 dark:hover:border-white/20 dark:hover:text-white"
+      >
+        <Images size={16} aria-hidden="true" />
+        Gallery
+      </button>
+      {open && createPortal(
+        <MediaGalleryModal
+          gallery={{ title: `${title} gallery`, media }}
+          onClose={() => setOpen(false)}
+        />,
+        document.body,
+      )}
+    </>
+  );
+}
 
 function isVideo(src: string) {
   return /\.(mp4|webm|mov)$/i.test(src);

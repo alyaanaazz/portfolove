@@ -1,73 +1,39 @@
 import type { Experience } from "@/types/portfolio";
+import { profile } from "@/data/profile";
 
-export const experience: Experience[] = [
+export const organizations: Experience[] = [
   {
-    company: "RISTEK Fasilkom UI",
-    role: "Product Management Portfolio Program of SISTECH 2026",
-    type: "Seasonal Bootcamp",
-    location: "Universitas Indonesia",
-    startDate: "2026",
-    endDate: "2026",
-    description:
-      "Leading strategic project planning initiatives within the Group 6 for final project, with a focus on organizational growth and cross-path collaboration.",
-    logo: "/images/experience/ristek.png",
-    gallery: ["/images/experience/sistech-1.png", "/images/experience/sistech-2.png", "/images/experience/sistech-3.png"],
-    achievements: [
-      "Spearheaded the development of SisPro (Sisters Protect), a women’s security system, by leading a cross-functional team of 5 diverse workstreams and conducted end-to-end product lifecycle management, from market research and requirement mapping to final deployment, as the program's capstone project.",
-      "Collaborated with a multidisciplinary team to ensure product-market fit and technical viability, successfully delivering the project within the program timeline.",
-    ],
-    technologies: [
-      "Product Management",
-      "Product Planning",
-      "Communication",
-      "Team Work",
-      "Stakeholder Management",
-    ],
-  },
-  {
-    company: "BEM Fakultas Ilmu Komputer Universitas Indonesia",
-    role: "Project Manager - Business & Partnership Bureau",
-    type: "Organizational",
-    location: "Universitas Indonesia",
-    startDate: "2026",
-    endDate: "Present",
-    description:
-      "Leading strategic project planning and partnership initiatives within the Business and Partnership Bureau, with a focus on organizational growth and stakeholder collaboration.",
-    logo: "/images/experience/bem.png",
-    gallery: ["/images/experience/bem.png"],
-    achievements: [
-      "Spearheading strategic partnership acquisitions and sponsorship pipelines, negotiating high-impact terms to secure external funding and organizational resources.",
-    ],
-    technologies: [
-      "Project Management",
-      "Project Planning",
-      "Partnership",
-      "Stakeholder Management",
-    ],
-  },
-  {
-    company: "COMPFEST",
+    company: "COMPFEST 18",
     role: "Manager of Academy",
     type: "Organizational",
     location: "Universitas Indonesia",
     startDate: "2026",
     endDate: "Present",
     description:
-      "Leading the Academy division of COMPFEST, managing educational initiatives and coordinating programs designed to provide accessible and impactful technology learning experiences.",
+      "I lead a team of 70 running four bootcamps in software engineering, product management, data science, and UX.",
     logo: "/images/experience/cf18.png",
     gallery: ["/images/experience/cf18-1.png"],
     achievements: [
-      "Orchestrating 4 multi-track national bootcamps across Software Engineering, Product Management, Data Science, and UX, targeting 4,400+ nationwide participants.",
-      "Drove a 110.47% YoY surge in applicant volume compared to COMPFEST 17 through strategic curriculum redesign and targeted marketing outreach.",
-      "Leading cross-functional teams in curriculum execution, speaker acquisition, and participant operations for Indonesia's largest student-led IT event.",
+      "Planned and delivered programs that reached more than 4,400 participants.",
+      "Coordinated 97 industry speakers, mentors, and judges for 91 selected mentees. The program achieved a 98.7% success rate.",
     ],
-    technologies: [
-      "Leadership",
-      "Program Management",
-      "Project Management",
-      "Education",
-      "Event Management",
+    technologies: ["Leadership", "Program Management", "Education", "Event Management"],
+  },
+  {
+    company: "BEM Fasilkom UI",
+    role: "Project Manager, Business & Partnership Bureau",
+    type: "Organizational",
+    location: "Universitas Indonesia",
+    startDate: "2026",
+    endDate: "Present",
+    description:
+      "I manage partnerships and sponsorships for student initiatives at BEM Fasilkom UI.",
+    logo: "/images/experience/bem.png",
+    gallery: ["/images/experience/bem.png"],
+    achievements: [
+      "Work with prospective partners to identify shared goals and negotiate sponsorship agreements that fund student programs.",
     ],
+    technologies: ["Project Management", "Partnerships", "Negotiation", "Stakeholder Management"],
   },
   {
     company: "BETIS Fasilkom UI",
@@ -75,14 +41,14 @@ export const experience: Experience[] = [
     type: "Organizational",
     location: "Universitas Indonesia",
     startDate: "2026",
-    endDate: "Present",
+    endDate: "2026",
     description:
-      "Overseeing human resources initiatives at BETIS Fasilkom UI, covering recruitment, staff development, performance evaluation, internal communication, and organizational culture.",
+      "Managed recruitment, onboarding, and staff development for BETIS Fasilkom UI.",
     logo: "/images/experience/betis.png",
     gallery: ["/images/experience/betis1-1.png"],
     achievements: [
-      "Directing the talent acquisition lifecycle to recruit, onboard, and manage top-tier committee members aligned with organizational standards.",
-      "Frameworked internal communication channels and performance evaluation metrics to maintain team productivity and a zero-conflict workplace culture.",
+      "Organized staff development programs and performance reviews to help team members grow in their roles.",
+      "Improved communication between staff and management through team culture initiatives.",
     ],
     technologies: [
       "Human Resources",
@@ -91,6 +57,39 @@ export const experience: Experience[] = [
       "Team Development",
       "Organizational Culture",
     ],
+  },
+  {
+    company: "SISTECH 2025 by RISTEK Fasilkom UI",
+    role: "Portfolio Program Manager, Product Management",
+    type: "Organizational",
+    location: "Universitas Indonesia",
+    startDate: "2025",
+    endDate: "2025",
+    description:
+      "Managed the product management track of the SISTECH Portfolio Program, where women in tech built portfolio projects with mentors.",
+    logo: "/images/experience/ristek.png",
+    gallery: ["/images/experience/sistech1-1.png", "/images/experience/sistech1-2.png"],
+    achievements: [
+      "Selected as one of 20 managers for SISTECH 2025.",
+    ],
+    technologies: ["Product Management", "Program Management", "Mentorship"],
+  },
+  {
+    company: "Open House Fasilkom UI",
+    role: "Human Resources, Public Relations",
+    type: "Organizational",
+    location: "Universitas Indonesia",
+    startDate: "2025",
+    endDate: "2025",
+    description:
+      "Recruited and onboarded 18 members of the Public Relations team for Open House Fasilkom UI.",
+    logo: "/images/experience/oh.png",
+    gallery: ["/images/experience/oh25-1.png", "/images/experience/oh25-2.png", "/images/experience/oh25-3.png"],
+    achievements: [
+      "Designed training sessions to help the team communicate with visitors and coordinate event outreach.",
+      "Led three team bonding sessions and organized regular activities to keep the team connected.",
+    ],
+    technologies: ["Human Resources", "Recruitment", "Communication", "Team Development"],
   },
   {
     company: "COMPFEST",
@@ -113,28 +112,6 @@ export const experience: Experience[] = [
       "Training & Development",
       "Performance Management",
       "Team Engagement",
-    ],
-  },
-  {
-    company: "Open House Fasilkom UI",
-    role: "Human Resources - Public Relations",
-    type: "Organizational",
-    location: "Universitas Indonesia",
-    startDate: "2025",
-    endDate: "2025",
-    description:
-      "Supported the Public Relations division through recruitment, staff development, and team coordination to strengthen organizational operations and collaboration.",
-    logo: "/images/experience/oh.png",
-    gallery: ["/images/experience/oh25-1.png", "/images/experience/oh25-2.png", "/images/experience/oh25-3.png"],
-    achievements: [
-      "Managed recruitment, staff development, and workplace culture to support relations growth.",
-      "Focused on hiring top talent, organizing training programs, and ensuring a positive work environment.",
-    ],
-    technologies: [
-      "Human Resources",
-      "Recruitment",
-      "Communication",
-      "Team Development",
     ],
   },
   {
@@ -185,51 +162,6 @@ export const experience: Experience[] = [
     ],
   },
   {
-    company: "RISTEK Fasilkom UI",
-    role: "Product Management Portfolio Program Manager Intern - SISTECH 2025",
-    type: "Internship",
-    location: "Universitas Indonesia",
-    startDate: "2025",
-    endDate: "2025",
-    description:
-      "Managed the Product Management Portfolio Program under SISTECH 2025, an intensive initiative empowering young women in technology through portfolio building, mentorship, and hands-on cross-functional projects.",
-    logo: "/images/experience/ristek.png",
-    gallery: ["/images/experience/sistech1-1.png", "/images/experience/sistech1-2.png"],
-    achievements: [
-      "Chosen as 1 of 20 managers for SISTECH 2025, an exclusive tech program empowering women through mentorship and project-based learning.",
-    ],
-    technologies: [
-      "Product Management",
-      "Program Management",
-      "Mentorship",
-      "Communication",
-      "Career Development",
-    ],
-  },
-  {
-    company: "RISTEK Fasilkom UI",
-    role: "Member - Pekan RISTEK Network, Security & Operating System Open Class",
-    type: "Academic",
-    location: "Universitas Indonesia",
-    startDate: "2025",
-    endDate: "2025",
-    description:
-      "Selected to participate in Pekan RISTEK 2025's Network, Security, and Operating System Open Class from a pool of nearly 350 applicants.",
-    logo: "/images/experience/ristek.png",
-    gallery: ["/images/experience/netsos2025.png"],
-    achievements: [
-      "Selected as a participant from nearly 350 applicants for the specialized open class.",
-      "Explored foundational concepts in networking, cybersecurity, and operating systems.",
-      "Expanded technical knowledge through structured learning sessions and discussions.",
-    ],
-    technologies: [
-      "Cybersecurity",
-      "Computer Forensics",
-      "Networking",
-      "Operating Systems",
-    ],
-  },
-  {
     company: "Google Developer Groups on Campus Universitas Indonesia",
     role: "Member",
     type: "Community",
@@ -249,6 +181,29 @@ export const experience: Experience[] = [
       "Technology Community",
       "Networking",
       "Collaboration",
+    ],
+  },
+  {
+    company: "BETIS Fasilkom UI",
+    role: "Academician & Tutor Staff",
+    type: "Academic",
+    location: "Universitas Indonesia",
+    startDate: "2024",
+    endDate: "2025",
+    description:
+      "Supported academic activities by developing engaging learning materials, facilitating classes, and providing substitute teaching support to ensure continuity and quality of instruction.",
+    logo: "/images/experience/betis.png",
+    gallery: ["/images/experience/betis-1.png", "/images/experience/betis-2.png", ],
+    achievements: [
+      "Achieved a 70% university acceptance rate, with 42 out of 60 mentees admitted to top universities across Indonesia through tailored tutoring and curriculum design.",
+      "Co-authored academic modules, quizzes, and mock entrance exams while interviewing and onboarding incoming tutors.",
+    ],
+    technologies: [
+      "Teaching",
+      "Curriculum Development",
+      "Learning Design",
+      "Public Speaking",
+      "Academic Support",
     ],
   },
   {
@@ -275,28 +230,58 @@ export const experience: Experience[] = [
       "Presentation",
     ],
   },
+];
+
+export const bootcamps = [
   {
-    company: "BETIS Fasilkom UI",
-    role: "Academician & Tutor Staff",
-    type: "Academic",
+    title: profile.affiliations.appleAcademy.label,
+    logo: profile.affiliations.appleAcademy.logo,
+    role: "Learner at UC Jakarta",
+    status: "Incoming",
+    year: "2027",
+    description:
+      "I’ll join the 2027 cohort to learn how to design, build, and test apps for Apple platforms.",
+    website: { href: profile.affiliations.appleAcademy.href, label: "Academy website" },
+  },
+  {
+    title: "Arkavidia 11.0",
+    logo: "/images/experience/arkavidia.png",
+    logoHasPadding: true,
+    role: "Product Management Mentee, Academya",
+    status: "In progress",
+    description:
+      "I’m one of 14 mentees in the Product Management track. Across all career paths, the academy accepted 4.04% of applicants.",
+    website: { href: "https://arkavidia.com/academya", label: "Visit Academya" },
+  },
+  {
+    title: "SISTECH 2026",
+    logo: "/images/experience/ristek.png",
+    role: "Product Management Mentee, Portfolio Program",
+    status: "Completed",
+    year: "2026",
+    description:
+      "At RISTEK Fasilkom UI, I led a team across five disciplines from user research to the launch of SisPro, a travel safety app for women. I earned Best Mentee, and SisPro won Most Outstanding Final Project.",
+    project: { title: "SisPro", href: "/work/sispro" },
+    gallery: ["/images/experience/sistech-1.png", "/images/experience/sistech-2.png", "/images/experience/sistech-3.png"],
+  },
+];
+
+export const coursework: Experience[] = [
+  {
+    company: "Pekan RISTEK 2025",
+    role: "Network Security & Operating Systems Open Class",
+    type: "Coursework",
     location: "Universitas Indonesia",
-    startDate: "2024",
+    startDate: "2025",
     endDate: "2025",
     description:
-      "Supported academic activities by developing engaging learning materials, facilitating classes, and providing substitute teaching support to ensure continuity and quality of instruction.",
-    logo: "/images/experience/betis.png",
-    gallery: ["/images/experience/betis-1.png", "/images/experience/betis-2.png", ],
+      "Selected from hundreds of applicants to study computer networks, cybersecurity, and operating system internals.",
+    logo: "/images/experience/ristek.png",
+    gallery: ["/images/experience/netsos2025.png"],
     achievements: [
-      "Achieved a 70% university acceptance rate, with 42 out of 60 mentees admitted to top universities across Indonesia through tailored tutoring and curriculum design.",
-      "Co-authored academic modules, quizzes, and mock entrance exams while interviewing and onboarding incoming tutors.",
+      "Coursework included web exploitation and capture the flag challenges in cryptography, reverse engineering, and binary exploitation.",
     ],
-    technologies: [
-      "Teaching",
-      "Curriculum Development",
-      "Learning Design",
-      "Public Speaking",
-      "Academic Support",
-    ],
+    technologies: ["Cybersecurity", "Networking", "Operating Systems"],
   },
   {
     company: "RISTEK Fasilkom UI",

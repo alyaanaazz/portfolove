@@ -4,6 +4,25 @@ import { profile } from "@/data/profile";
 import { SectionReveal } from "@/components/ui/section-reveal";
 import { AboutIdCard } from "@/components/ui/about-id-card";
 
+function AffiliationLink({ name }: { name: keyof typeof profile.affiliations }) {
+  const { label, href, logo } = profile.affiliations[name];
+
+  return (
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="inline-flex max-w-full items-center gap-1 font-semibold text-zinc-950 underline decoration-black/20 underline-offset-4 transition hover:decoration-maroon-800 dark:text-white dark:decoration-white/20"
+    >
+      {label}
+      <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-md border border-black/10 bg-white/90">
+        <Image src={logo} alt="" width={16} height={16} className="h-4 w-4 object-contain" />
+      </span>
+      <ArrowUpRight size={14} aria-hidden="true" />
+    </a>
+  );
+}
+
 export function AboutSection() {
   return (
     <SectionReveal id="about" className="mt-16 border-t border-black/10 pt-12 dark:border-white/10 md:mt-20 md:pt-16">
@@ -19,65 +38,22 @@ export function AboutSection() {
         </div>
         <div className="space-y-8 text-base leading-8 text-zinc-700 dark:text-zinc-300 md:text-lg">
           <p>
-            I am a Third Year Computer Science student at{" "}
-            <a
-              href={profile.affiliations[0].href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-zinc-950 underline decoration-black/20 underline-offset-4 transition hover:decoration-maroon-800 dark:text-white dark:decoration-white/20"
-            >
-              {profile.affiliations[0].label}
-              <span className="inline-flex h-6 w-6 items-center justify-center rounded-md border border-black/10 bg-white/70 align-middle dark:border-white/10 dark:bg-white/10">
-                <Image src={profile.affiliations[0].logo} alt="" width={16} height={16} className="h-4 w-4 object-contain" aria-hidden="true" />
-              </span>
-              <ArrowUpRight size={14} aria-hidden="true" />
-            </a>
-            , bridging the gap between product management, engineering, and design. I design with intention and build with curiosity, focusing on creating systems that are as beautiful as they are resilient.
+            
+            I’m a third-year Computer Science student at{" "}
+            <AffiliationLink name="university" /> and an incoming learner in the
+            2027 cohort of the <AffiliationLink name="appleAcademy" /> at UC Jakarta.{" "}
+            {profile.bio} I love sitting at the intersection of product management, design, 
+            and engineering, especially breaking down messy problems, talking to users, and 
+            turning ideas into prototypes people can actually try.
           </p>
           <p>
-            Currently expanding impact as the Manager of Academy at{" "}
-            <a
-              href={profile.affiliations[3].href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-zinc-950 underline decoration-black/20 underline-offset-4 transition hover:decoration-maroon-800 dark:text-white dark:decoration-white/20"
-            >
-              {profile.affiliations[3].label}
-              <span className="inline-flex h-6 w-6 items-center justify-center rounded-md border border-black/10 bg-white/70 align-middle dark:border-white/10 dark:bg-white/10">
-                <Image src={profile.affiliations[3].logo} alt="" width={16} height={16} className="h-4 w-4 object-contain" aria-hidden="true" />
-              </span>
-              <ArrowUpRight size={14} aria-hidden="true" />
-            </a>{" "}
-            and Project Manager at{" "}
-            <a
-              href={profile.affiliations[1].href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-zinc-950 underline decoration-black/20 underline-offset-4 transition hover:decoration-maroon-800 dark:text-white dark:decoration-white/20"
-            >
-              {profile.affiliations[1].label}
-              <span className="inline-flex h-6 w-6 items-center justify-center rounded-md border border-black/10 bg-white/70 align-middle dark:border-white/10 dark:bg-white/10">
-                <Image src={profile.affiliations[1].logo} alt="" width={16} height={16} className="h-4 w-4 object-contain" aria-hidden="true" />
-              </span>
-              <ArrowUpRight size={14} aria-hidden="true" />
-            </a>{" "}
-            2026, combining technical foundation with strong organizational and leadership skills. Experienced in managing educational programs such as{" "}
-            <a
-              href={profile.affiliations[2].href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 font-semibold text-zinc-950 underline decoration-black/20 underline-offset-4 transition hover:decoration-maroon-800 dark:text-white dark:decoration-white/20"
-            >
-              {profile.affiliations[2].label}
-              <span className="inline-flex h-6 w-6 items-center justify-center rounded-md border border-black/10 bg-white/70 align-middle dark:border-white/10 dark:bg-white/10">
-                <Image src={profile.affiliations[2].logo} alt="" width={16} height={16} className="h-4 w-4 object-contain" aria-hidden="true" />
-              </span>
-              <ArrowUpRight size={14} aria-hidden="true" />
-            </a>
-            , fostering collaborative team environments, and driving impactful initiatives.
-          </p>
-          <p>
-            Always eager to explore emerging technologies, bridge technical gaps, and collaborate with driven professionals to create meaningful solutions.
+            That same habit of bringing structure to complex work carries into my internship in 
+            Human Capital Organizational Capability at{" "}
+            <AffiliationLink name="pertamina" />, where I document business processes and map 
+            out clear ownership at every step. On campus, I bring people and programs together: I serve as Manager of Academy at{" "}
+            <AffiliationLink name="compfest" />. to run bootcamps across software engineering, product management, data science, and UX, 
+            while also driving partnerships and sponsorships as a Project Manager at{" "}
+            <AffiliationLink name="bem" />.
           </p>
           <div className="grid gap-5 sm:grid-cols-2">
             <div className="rounded-2xl border border-black/10 bg-black/[0.03] p-6 dark:border-white/10 dark:bg-white/[0.03]">
