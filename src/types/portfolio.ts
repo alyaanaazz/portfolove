@@ -14,11 +14,11 @@ export type Profile = {
   designPhilosophy: string;
   developmentPhilosophy: string;
   currentInterests: string[];
-  affiliations: {
+  affiliations: Record<"university" | "appleAcademy" | "pertamina" | "compfest" | "bem", {
     label: string;
     href: string;
     logo: string;
-  }[];
+  }>;
   location: string;
   timezone: string;
   email: string;
@@ -64,8 +64,8 @@ export type Experience = {
   company: string;
   role: string;
   type: string;
-  location: string;
-  startDate: string;
+  location?: string;
+  startDate?: string;
   endDate: string;
   description: string;
   logo?: string;
